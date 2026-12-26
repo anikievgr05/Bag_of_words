@@ -1,10 +1,7 @@
-import numpy as np
-
-
-class TFIDFService:
+class CreateTF_IDFAction():
     def __init__(self, tf_vectors, idf_vector):
-        self.tf_vectors = tf_vectors  # Словарь {имя_дока: TF-вектор}
-        self.idf_vector = idf_vector  # Общий IDF-вектор (массив)
+        self.tf_vectors = tf_vectors
+        self.idf_vector = idf_vector
 
     def __call__(self):
         tfidf_vectors = {}

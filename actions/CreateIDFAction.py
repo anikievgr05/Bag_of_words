@@ -1,13 +1,13 @@
 import numpy as np
 
 
-class IDFService:
-    def __init__(self, vectors):
+class CreateIDFAction:
+    def __init__(self, vectors: dict):
         self.vectors = vectors
         self.N = len(vectors)
         self.vocab_size = len(next(iter(vectors.values())))
 
-    def __call__(self):
+    def __call__(self) -> np.array:
         df = np.zeros(self.vocab_size)
 
         for vec in self.vectors.values():
