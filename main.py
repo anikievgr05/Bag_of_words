@@ -1,3 +1,7 @@
+# Методы в  main.py сгенерированы ИИ для проверки созданного функционала сервисов . Чистую реализацию см. ранее в коммитах )
+
+
+
 import sys
 import json
 import time
@@ -117,7 +121,6 @@ def run_batch_tests(json_file_path: str = "queries.json"):
         print(f"Среднее время поиска: {avg_time:.4f} сек.")
     print("=" * 60)
 
-# Методы сгенерированы ИИ main.py . Чистую реализацию см. ранее в коммитах )
 def run_interactive_mode():
     """Обычный интерактивный режим работы поиска."""
     service = initialize_search()
