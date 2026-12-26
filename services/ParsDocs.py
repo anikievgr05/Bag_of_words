@@ -12,10 +12,10 @@ class ParsDocs:
     def __init__(self):
         load_dotenv()
 
-        if os.getenv("DOC_PATH") == "":
-            raise Exception("Переменная env не определена")
-        else:
-            self.path = os.getenv("DOC_PATH")
+        if not os.getenv("DOC_PATH"):
+            raise Exception("Переменная окружения DOC_PATH не определена")
+
+        self.path = os.getenv("DOC_PATH")
 
     def __call__(self) -> dict:
         textDocs = self._private_getTextDocs(self.path)
